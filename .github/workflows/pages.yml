@@ -4,6 +4,9 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  # Refresh the deployed badges even if the optional signed sync is unavailable.
+  schedule:
+    - cron: '42 6 * * *'
 
 permissions:
   contents: read
@@ -19,7 +22,8 @@ concurrency:
 
 jobs:
   deploy:
-    runs-on: ubuntu-latest
+    # Playwright 1.56.1 has a Chromium build for Ubuntu 24.04.
+    runs-on: ubuntu-24.04
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
