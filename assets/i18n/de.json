@@ -112,6 +112,8 @@
   "hero.status": "Offen für Rollen in KI-Sicherheit &amp; DevSecOps",
   "lab.clean.sub": "Nutzlast hat alle {n} deterministischen Prüfungen bestanden",
   "lab.clean.title": "Keine Erkennungen",
+  "hero.w1d": "Baut KI-Sicherheitskontrollen, deren Entscheidungen man lesen kann statt nur zu punkten.",
+  "hero.w2d": "Und greift sie ehrlich an, veröffentlicht, was nicht gehalten hat.",
   "lab.engine": "Policy-Engine · Entscheidung",
   "lab.label": "Zu prüfender Prompt",
   "lab.link": "Die echte Implementierung lesen →",

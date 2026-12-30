@@ -13,7 +13,7 @@
    "site": "jaisurya93945.github.io/portfolio",
    "location": "Chennai, India"
   },
-  "summary": "AI Security Engineer at SecGenie with a background in security operations, cloud infrastructure, and applied AI. Certified Ethical Hacker (CEH) with hands-on experience in SIEM monitoring, vulnerability assessment, and incident response. Founded CipherAI, a production AI SaaS platform integrating LLM APIs, authentication, and payments for a live, revenue-generating client. Targeting AI Engineer, AI Security Engineer, DevSecOps, and Cloud/Security roles.",
+  "summary": "AI Security Engineer at SecGenie. Built SentinelCore to inspect LLM traffic and IdenSec to check the origin of agent tool arguments. Founded CipherAI and delivered 50+ AI tools to a paying client. Earned the Certified Ethical Hacker (CEH) credential and worked on SIEM monitoring, incident response, and vulnerability assessment.",
   "skills": [
    {
     "label": "Security Operations",
@@ -25,7 +25,7 @@
    },
    {
     "label": "AI & Development",
-    "value": "LLM API Integration (OpenAI, OpenRouter), AI SaaS Architecture, Python, Bash, JavaScript/TypeScript, React, Firebase, Supabase"
+    "value": "LLM Guardrails, Prompt Injection Detection, Agent Security, Python, FastAPI, Bash, JavaScript/TypeScript, React, Firebase, Supabase, LLM APIs (OpenAI, OpenRouter)"
    }
   ],
   "experience": [
@@ -44,7 +44,7 @@
     "to": "2026-11",
     "whenRaw": "January 2025 – November 2026",
     "bullets": [
-     "Architected and built a multi-product AI SaaS platform (cipherai.in) spanning LLM chat, image/video generation, cybersecurity education, a job portal, hackathons, and certification systems."
+     "Built a multi-product AI platform for a paying client offering chat, image and video generation, security education, and a job portal."
     ]
    },
    {
@@ -72,11 +72,25 @@
   ],
   "projects": [
    {
+    "name": "SentinelCore",
+    "stack": "Python, FastAPI, SQLite, Docker",
+    "bullets": [
+     "Built an LLM gateway for prompts, documents, and tool calls. Measured 96.8% precision and 17.7% recall on 744 labeled examples in v0.3."
+    ]
+   },
+   {
+    "name": "IdenSec",
+    "stack": "Python, AgentDojo",
+    "bullets": [
+     "Built a policy layer that checks whether untrusted content determined a tool argument. Measured 96.7% security at 43.3% utility in one AgentDojo configuration."
+    ]
+   },
+   {
     "name": "CipherAI — AI SaaS Platform (Founder)",
     "stack": "React, TypeScript, Firebase, Supabase, OpenRouter API, Clerk, Razorpay",
     "bullets": [
-     "Integrated LLM APIs (OpenAI, OpenRouter) with Clerk authentication, Firebase Firestore, and Supabase storage to power 50+ AI tools and a credit-based usage system.",
-     "Implemented Razorpay payment processing and an admin dashboard for user, job, and certificate management; delivered the platform to a real paying client, generating revenue from a live production SaaS product."
+     "Integrated OpenAI and OpenRouter with Clerk, Firestore, and Supabase to support 50+ AI tools with credit-based billing.",
+     "Implemented Razorpay payments and an admin dashboard for users, job listings, and certificates."
     ]
    },
    {

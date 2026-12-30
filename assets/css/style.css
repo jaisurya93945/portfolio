@@ -198,89 +198,57 @@ kbd{font-family:var(--mono);font-size:.76rem;color:var(--ink-3)}
   color:var(--ink-2)}
 .hero-loc{margin:0;font-size:.79rem;letter-spacing:.06em;color:var(--ink-3)}
 
-.hero-split{display:grid;align-items:center;grid-template-columns:minmax(0,1fr) min(30vw,430px) minmax(0,1.12fr);
-  gap:clamp(22px,3.2vw,60px);margin-block:clamp(22px,2vw,40px)}
-.hero-name{font:750 clamp(3rem,5.15vw,5.6rem)/.98 var(--display);letter-spacing:-.054em;margin:14px 0 18px}
-.identity{font-size:.86rem;letter-spacing:.04em;color:var(--ink-2)}
-.identity span,.hero-role{color:var(--hi)}
-.hero-role{font:550 clamp(1.1rem,1.46vw,1.5rem)/1.4 var(--display);text-wrap:balance}
-.hs-l .cta{margin-top:26px}
-.hs-portrait{position:relative;isolation:isolate;margin:0}
-.hs-portrait img{display:block;width:100%;height:auto;position:relative;z-index:1}
-.hs-glow{position:absolute;inset:0 -10%;background:radial-gradient(closest-side,var(--glow-1),transparent)}
-.orbit{position:absolute;top:6%;left:-6%;width:112%;max-width:none;color:var(--hi)}
-.orbit .sweep{transform-origin:center}
-.guide{min-width:0;padding:clamp(20px,2vw,32px);border:1px solid var(--line);
-  border-radius:22px;background:linear-gradient(142deg,var(--accent-dim),transparent 50%),var(--s1);
-  box-shadow:0 18px 55px -40px var(--accent),inset 0 1px var(--edge)}
-.guide-head{display:flex;align-items:center;gap:11px}
-.guide h2{margin:0;font-size:1.22rem;letter-spacing:-.025em;line-height:1.3}
-.wave{color:var(--hi);flex:none}
-.wave path{transform-origin:center}
-.guide-reset{margin-left:auto;font-size:.8rem;color:var(--accent);padding:5px}
-#guideAnswer{font-size:.93rem;color:var(--ink-2);line-height:1.55;margin:16px 0;text-wrap:pretty;overflow-wrap:anywhere}
-#guideAnswer a{color:var(--hi);display:inline-block;margin-top:6px;font-weight:550}
-.guide-options{display:flex;gap:7px;flex-wrap:wrap}
-.guide-options :is(a,button){padding:6px 11px;border:1px solid var(--line);border-radius:20px;font-size:.8rem;line-height:1.45}
-.guide-options .play{background:var(--hi-dim);color:var(--hi)}
-.guide-options .play::before{content:"▶";font-size:.67rem;margin-right:7px}
-.guide-options :is(a,button):hover{color:var(--hi);border-color:var(--hi)}
-#guideForm{display:flex;gap:8px;background:var(--bg);border:1px solid var(--line-2);border-radius:12px;padding:6px;margin-top:20px}
-#guideForm:focus-within{border-color:var(--accent)}
-#guideInput{font:inherit;font-size:.9rem;flex:1;min-width:0;background:none;border:0;color:var(--ink);padding:0 8px}
-#guideInput::placeholder{color:var(--ink-3)}
-#guideInput:focus-visible{outline:none}
-#guideForm button{display:grid;place-items:center;border-radius:8px;background:var(--grad);color:var(--on-accent);width:36px;height:36px}
-.guide-note{font:400 .72rem/1.5 var(--mono);margin-top:10px;color:var(--ink-2)}
-@media(prefers-reduced-motion:no-preference){
-  @keyframes enter-hero{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
-  @keyframes orbit-scan{from{transform:rotate(-175deg)}to{transform:rotate(0)}}
-  @keyframes voice{50%{transform:scaleY(.28)}}
-  .hs-l,.guide{animation:enter-hero .65s var(--ease) both}
-  .guide{animation-delay:.16s}
-  .sweep{animation:orbit-scan 3s var(--ease) both}
-  .hs-portrait:hover .sweep{animation:orbit-scan 1.8s ease-out reverse}
-  .wave path{animation:voice .9s ease-in-out 4}
-  .wave path:nth-child(even){animation-delay:.25s}
-  .wave path:nth-child(3){animation-delay:.48s}
-  .guide:focus-within .wave path{animation-iteration-count:infinite}
-  #guideAnswer p,.guide-options button{animation:enter-hero .26s ease-out both}
-  .guide-options button{transition:border-color .2s,color .2s}
-}
+.hero-split{display:grid;align-items:center;
+  grid-template-columns:minmax(0,1fr) minmax(280px,min(39vw,560px)) minmax(0,1fr);
+  gap:clamp(16px,2.6vw,48px);margin-top:clamp(18px,2.4vw,34px)}
 
-.hero-foot{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:center;
+.hero-name{margin:0 0 clamp(14px,1.6vw,22px);font-family:var(--display);font-weight:700;
+  letter-spacing:-.04em;line-height:.94;font-size:clamp(1.5rem,2.6vw,2.4rem);color:var(--ink-2)}
+.hs-word{margin:0;font-family:var(--display);font-weight:700;letter-spacing:-.05em;
+  line-height:.86;font-size:clamp(2rem,4.9vw,5.4rem);color:var(--ink)}
+.hs-code::before{content:"<";color:var(--accent);margin-right:.04em}
+.hs-code::after{content:">";color:var(--accent);margin-left:.04em}
+.hs-sub{margin:16px 0 0;max-width:30ch;font-size:.94rem;line-height:1.55;color:var(--ink-2)}
+.hs-r{text-align:right}
+.hs-r .hs-sub{margin-left:auto}
+.hs-tags{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:6px;margin:18px 0 0;
+  padding:0;list-style:none}
+.hs-tags li{font-family:var(--mono);font-size:.75rem;letter-spacing:.06em;color:var(--ink-3);
+  border:1px solid var(--line);border-radius:100px;padding:3px 10px}
+
+/* The artwork's ground is retoned to the site's own blue-black and its edges
+   are feathered to nothing, so there is no plate and no frame — it simply
+   stops. The glow behind it is the page's accent, which ties the two together
+   on either theme. */
+.hs-portrait{position:relative;margin:0 0 -3%;isolation:isolate}
+.hs-portrait img{display:block;width:100%;height:auto;position:relative;z-index:1}
+.hs-glow{position:absolute;z-index:0;inset:-12% 0 -4%;pointer-events:none;
+  background:
+    radial-gradient(58% 46% at 50% 42%, var(--glow-1), transparent 72%),
+    radial-gradient(46% 34% at 70% 70%, var(--glow-2), transparent 74%)}
+:root{--glow-1:rgba(145,148,229,.20); --glow-2:rgba(145,148,229,.10)}
+:root[data-theme="light"]{--glow-1:rgba(50,55,224,.14); --glow-2:rgba(50,55,224,.08)}
+
+.hero-foot{display:grid;grid-template-columns:minmax(0,1fr) auto;
+  gap:clamp(16px,2.4vw,44px);align-items:center;margin-top:clamp(18px,2.2vw,30px);
   padding-top:clamp(18px,2.2vw,28px);border-top:1px solid var(--line)}
 .hero-foot .lede{max-width:var(--measure);margin:0;font-size:1rem;color:var(--ink-2)}
 .hero-foot .actions{display:flex;flex-direction:column;align-items:flex-end;gap:14px}
 .hero-foot .cta{margin-top:0;justify-content:flex-end}
 .hero-foot .socials{margin-top:0}
-@media(max-width:1100px){
-  .hero-split{grid-template-columns:1fr 42vw;gap:24px}
-  .hero-name{font-size:clamp(2.9rem,7.5vw,5.3rem)}
-  .guide{grid-column:1/-1}
+
+@media (max-width:1140px){
+  .hero-split{grid-template-columns:1fr;gap:26px;justify-items:center;text-align:center}
+  .hs-portrait{order:-1;width:min(80vw,450px);margin-bottom:0}
+  .hs-r,.hs-l{text-align:center}
+  .hs-sub{margin-inline:auto;max-width:40ch}
+  .hs-tags{justify-content:center}
+  .hs-word{font-size:clamp(2.6rem,12vw,4rem)}
+  .hero-name{font-size:clamp(1.3rem,5vw,1.8rem)}
   .hero-foot{grid-template-columns:1fr;gap:20px}
   .hero-foot .actions{align-items:flex-start}
   .hero-foot .cta{justify-content:flex-start}
 }
-@media(max-width:640px){
-  .hero-split{grid-template-columns:minmax(0,1fr) 38vw;gap:18px 10px}
-  .hs-l{display:contents}
-  .identity{grid-column:1;grid-row:1;font-size:.71rem;align-self:end}
-  .hero-name{grid-column:1;grid-row:2;font-size:clamp(1.7rem,8.1vw,3.15rem);margin:-7px 0}
-  .hero-role{grid-column:1;grid-row:3;font-size:1rem;align-self:start}
-  .hs-portrait{grid-column:2;grid-row:1/4}
-  .hs-l .cta{grid-column:1/-1;margin:0}
-  .hs-l .btn{flex:auto;justify-content:center;padding:9px 12px}
-  .guide{padding:18px;border-radius:16px}
-  .guide-options :is(a,button){font-size:.8rem;padding:7px 10px}
-  #guideInput{font-size:1rem}
-  .guide-note{font-size:.68rem}
-}
-html.nav-compact .nav-actions{margin-left:auto}
-@media(max-width:1020px){.nav-actions{margin-left:auto}}
-.mobile-menu{max-height:calc(100dvh - 60px);overflow-y:auto}
-.nav-links a{white-space:nowrap}
-
 
 /* ---------- hero: compact, dense ---------- */
 
@@ -1560,14 +1528,14 @@ a.ctf:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-ra
 
 @supports ((-webkit-background-clip:text) or (background-clip:text)){
   /* fit-content, so the gradient spans the glyphs and not the empty column */
-  .ring-mid strong,.t.stat b{width:fit-content;
+  .hs-code,.ring-mid strong,.t.stat b{width:fit-content;
     background:var(--grad);-webkit-background-clip:text;background-clip:text;
     -webkit-text-fill-color:transparent;color:transparent}
   .ring-mid .slash{-webkit-text-fill-color:var(--ink-3)}
 }
 /* Windows high-contrast drops backgrounds; a transparent fill would vanish */
 @media (forced-colors:active){
-  .ring-mid strong,.t.stat b{background:none;
+  .hs-code,.ring-mid strong,.t.stat b{background:none;
     -webkit-text-fill-color:CanvasText;color:CanvasText}
 }
 
@@ -1602,7 +1570,8 @@ a.t.link:hover,.ccard:hover,.ccard:focus-within{
 .hero-loc{font-size:.75rem;letter-spacing:.02em}
 /* a fit-content block ignores text-align, so the right-hand hero word has to
    be pushed over explicitly — and centred once the hero stacks */
-
+.hs-r .hs-code{margin-left:auto}
+@media (max-width:1140px){.hs-r .hs-code{margin-inline:auto}}
 
 /* =========================================================
    Credentials, as a showcase. The panel that boxed the cards is gone — it put
@@ -1687,3 +1656,11 @@ a.t.link:hover,.ccard:hover,.ccard:focus-within{
      it drops below the pill instead of the pill sitting on its corner */
   .cc-shot.is-scan img,.cc-shot.is-badge img{padding-top:48px}
 }
+
+/* Keep the original portrait plate. Put the brief with the work samples. */
+.proof .brief-link{display:inline-flex;margin:0 0 18px;color:var(--accent)}
+html.nav-compact .nav-actions{margin-left:auto}
+@media(max-width:1020px){.nav-actions{margin-left:auto}}
+.mobile-menu{max-height:calc(100dvh - 60px);overflow-y:auto}
+.nav-links a{white-space:nowrap}
+main section[id]{scroll-margin-top:64px}

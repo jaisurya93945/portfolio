@@ -112,6 +112,8 @@
   "hero.status": "Ouvert aux postes en sécurité de l'IA &amp; DevSecOps",
   "lab.clean.sub": "la charge utile a passé les {n} contrôles déterministes",
   "lab.clean.title": "Aucune détection",
+  "hero.w1d": "Construit des contrôles de sécurité IA dont on peut lire les décisions, pas seulement le score.",
+  "hero.w2d": "Et les attaque honnêtement, en publiant ce qui n'a pas tenu.",
   "lab.engine": "moteur de politique · décision",
   "lab.label": "Prompt à inspecter",
   "lab.link": "Lire l'implémentation réelle →",

@@ -112,6 +112,8 @@
   "hero.status": "Otwarty na role w bezpieczeństwie AI &amp; DevSecOps",
   "lab.clean.sub": "ładunek przeszedł wszystkie {n} deterministycznych kontroli",
   "lab.clean.title": "Brak wykryć",
+  "hero.w1d": "Buduje zabezpieczenia AI, których decyzje da się przeczytać, a nie tylko ocenić.",
+  "hero.w2d": "I uczciwie je atakuje, publikując to, co nie wytrzymało.",
   "lab.engine": "silnik polityk · decyzja",
   "lab.label": "Prompt do sprawdzenia",
   "lab.link": "Przeczytaj prawdziwą implementację →",

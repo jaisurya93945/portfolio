@@ -112,6 +112,8 @@
   "hero.status": "Disponível para funções em segurança de IA &amp; DevSecOps",
   "lab.clean.sub": "a carga útil passou em todas as {n} verificações determinísticas",
   "lab.clean.title": "Sem detecções",
+  "hero.w1d": "Constrói controlos de segurança de IA cujas decisões se podem ler, não apenas pontuar.",
+  "hero.w2d": "E ataca-os com honestidade, publicando o que não aguentou.",
   "lab.engine": "motor de políticas · decisão",
   "lab.label": "Prompt a inspecionar",
   "lab.link": "Ler a implementação real →",

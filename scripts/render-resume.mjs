@@ -10,11 +10,10 @@
  * resume.html and the repository stays entirely text.
  */
 import { chromium } from 'playwright';
-import { fileURLToPath } from 'node:url';
-import { dirname, resolve, sep } from 'node:path';
+import { resolve } from 'node:path';
 import { copyFileSync, existsSync, mkdirSync } from 'node:fs';
+import { origin, preview, root } from './preview.mjs';
 
-const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const outDir = resolve(root, 'assets/cv');
 mkdirSync(outDir, { recursive: true });
 
@@ -26,20 +25,10 @@ const REGIONS = [
   { id: 'in',  file: 'Badathala-Jaisurya-Resume-India.pdf' }
 ];
 
-// file:// pages cannot reliably fetch the uploaded résumé JSON. Give the
-// renderer a same-origin view of the build without opening a listening port.
 const browser = await chromium.launch();
 try {
-  const page = await browser.newPage();
-  const origin = 'https://portfolio.test';
+  const page = await preview(browser);
   const hasSource = existsSync(resolve(outDir, 'resume-data.json'));
-  await page.route('**/*', async route => {
-    const url = new URL(route.request().url());
-    const file = resolve(root, '.' + decodeURIComponent(url.pathname));
-    if (url.origin !== origin || !file.startsWith(root + sep)) return route.abort();
-    if (!existsSync(file)) return route.fulfill({ status: 404, body: '' });
-    await route.fulfill({ path: file });
-  });
 
   for (const { id, file } of REGIONS) {
     await page.goto(origin + '/resume.html?region=' + id, { waitUntil: 'networkidle' });
