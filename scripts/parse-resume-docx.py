@@ -51,7 +51,7 @@ HEADINGS = {
 }
 
 
-LINKEDIN = 'linkedin.com/in/badathala-jaisurya'
+LINKEDIN = 'https://www.linkedin.com/in/badathala-jaisurya/'
 
 
 def paragraphs(docx_path):
@@ -98,7 +98,7 @@ def parse_when(text):
 
 
 def split_entry(text):
-    """'\\tDevOps Engineer | Stackly\\tMarch 2026 - Present' -> parts."""
+    """'\\tJob Title | Company\\tMarch 2026 - Present' -> parts."""
     cols = [c.strip() for c in text.split('\t') if c.strip()]
     head = cols[0] if cols else text.strip()
     when = cols[-1] if len(cols) > 1 else ''
@@ -211,13 +211,11 @@ def parse_contact(lines):
         return m.group(0).strip() if m else ''
     # The raw contact line is published verbatim, so normalising only the
     # parsed field would still ship the stale vanity URL in the payload.
-    lines = [re.sub(r'linkedin\.com/in/[\w-]+', LINKEDIN, ln, flags=re.I) for ln in lines]
+    lines = [re.sub(r'(?:https?://)?(?:www\.)?linkedin\.com/in/[\w-]+/?', LINKEDIN, ln, flags=re.I) for ln in lines]
     return {
         'raw': lines,
         'email': find(r'[\w.+-]+@[\w-]+\.[a-z]{2,}'),
         'phone': find(r'\+?\d[\d\s()-]{7,}\d'),
-        # The uploaded .docx still carries an older vanity URL; the site
-        # publishes the current one regardless of what the document says.
         'linkedin': LINKEDIN if find(r'linkedin\.com/in/[\w-]+') else '',
         'github': find(r'github\.com/[\w-]+'),
         'site': find(r'[\w.-]+\.github\.io[\w/-]*'),

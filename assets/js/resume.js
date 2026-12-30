@@ -21,7 +21,7 @@
       location: { en: 'Chennai, India', de: 'Chennai, Indien' },
       phone: '+91 8143516981',
       email: 'jaisurya524126@gmail.com',
-      linkedin: 'linkedin.com/in/badathala-jaisurya',
+      linkedin: 'https://www.linkedin.com/in/badathala-jaisurya/',
       github: 'github.com/jaisurya93945',
       site: 'jaisurya93945.github.io/portfolio'
     },
@@ -39,8 +39,8 @@
     ],
 
     summary: {
-      en: 'DevOps and cybersecurity engineer bridging security operations, cloud infrastructure and applied AI. Certified Ethical Hacker with hands-on experience in SIEM monitoring, vulnerability assessment and incident response, now applying that foundation to DevSecOps and cloud infrastructure as a DevOps Engineer at Stackly. Founder of CipherAI, a production AI SaaS platform serving a live paying client, and author of SentinelCore and IdenSec — open-source defences for prompt injection and agent tool-call provenance.',
-      de: 'DevOps- und Cybersecurity-Engineer an der Schnittstelle von Security Operations, Cloud-Infrastruktur und angewandter KI. Certified Ethical Hacker mit praktischer Erfahrung in SIEM-Monitoring, Schwachstellenanalyse und Incident Response; dieses Fundament wende ich heute als DevOps Engineer bei Stackly auf DevSecOps und Cloud-Infrastruktur an. Gründer von CipherAI, einer produktiven KI-SaaS-Plattform mit zahlendem Kunden, sowie Autor von SentinelCore und IdenSec — quelloffenen Abwehrmechanismen gegen Prompt Injection und für die Provenance von Agenten-Tool-Aufrufen.'
+      en: 'AI Security Engineer at SecGenie with a background in security operations, cloud infrastructure and applied AI. Certified Ethical Hacker with hands-on experience in SIEM monitoring, vulnerability assessment and incident response. Founded CipherAI, a production AI SaaS platform serving a paying client. Author of SentinelCore and IdenSec — open-source defences for prompt injection and agent tool-call provenance.',
+      de: 'AI Security Engineer bei SecGenie mit Erfahrung in Security Operations, Cloud-Infrastruktur und angewandter KI. Certified Ethical Hacker mit praktischer Erfahrung in SIEM-Monitoring, Schwachstellenanalyse und Incident Response. Gründer von CipherAI, einer produktiven KI-SaaS-Plattform mit zahlendem Kunden, sowie Autor von SentinelCore und IdenSec — quelloffenen Abwehrmechanismen gegen Prompt Injection und für die Provenance von Agenten-Tool-Aufrufen.'
     },
     objective: {
       en: 'Targeting AI Security Engineer, DevSecOps, MLOps and Cloud Security roles.',
@@ -63,18 +63,11 @@
     ],
 
     experience: [
-      { role: { en: 'DevOps Engineer', de: 'DevOps Engineer' },
-        org: 'Stackly', from: '2026-03', to: null,
-        bullets: {
-          en: ['Manage cloud infrastructure and CI/CD pipelines supporting scalable backend deployment.',
-               'Operate containerised applications with Docker, improving system reliability and deployment consistency.',
-               'Drive DevOps and DevSecOps practice across build, release and deployment workflows.'],
-          de: ['Verantwortung für Cloud-Infrastruktur und CI/CD-Pipelines zur skalierbaren Backend-Bereitstellung.',
-               'Betrieb containerisierter Anwendungen mit Docker; höhere Systemzuverlässigkeit und konsistentere Deployments.',
-               'Etablierung von DevOps- und DevSecOps-Praktiken über Build-, Release- und Deployment-Workflows hinweg.']
-        } },
+      { role: { en: 'AI Security Engineer', de: 'AI Security Engineer' },
+        org: 'SecGenie', from: '2026-12', to: null,
+        bullets: { en: [], de: [] } },
       { role: { en: 'Founder & Engineer', de: 'Gründer & Engineer' },
-        org: 'CipherAI — cipherai.in', from: '2025-01', to: null,
+        org: 'CipherAI — cipherai.in', from: '2025-01', to: '2026-11',
         bullets: {
           en: ['Architected and built a multi-product AI SaaS platform spanning LLM chat, image and video generation, cybersecurity education, a job portal, hackathons and certification.',
                'Integrated LLM APIs (OpenAI, OpenRouter) with Clerk authentication, Firebase Firestore and Supabase storage to power 50+ AI tools on a credit-based usage system.',

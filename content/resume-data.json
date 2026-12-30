@@ -4,16 +4,16 @@
   "contact": {
    "raw": [
     "Chennai, India  |  +91-8143516981  |  jaisurya524126@gmail.com",
-    "linkedin.com/in/badathala-jaisurya  |  github.com/jaisurya93945  |  jaisurya93945.github.io/portfolio"
+    "https://www.linkedin.com/in/badathala-jaisurya/  |  github.com/jaisurya93945  |  jaisurya93945.github.io/portfolio"
    ],
    "email": "jaisurya524126@gmail.com",
    "phone": "+91-8143516981",
-   "linkedin": "linkedin.com/in/badathala-jaisurya",
+   "linkedin": "https://www.linkedin.com/in/badathala-jaisurya/",
    "github": "github.com/jaisurya93945",
    "site": "jaisurya93945.github.io/portfolio",
    "location": "Chennai, India"
   },
-  "summary": "DevOps and Cybersecurity engineer bridging security operations, cloud infrastructure, and applied AI. Certified Ethical Hacker (CEH) with hands-on experience in SIEM monitoring, vulnerability assessment, and incident response, now applying that foundation to DevSecOps and cloud infrastructure as a DevOps Engineer at Stackly. Founder of CipherAI, a production AI SaaS platform integrating LLM APIs, authentication, and payments for a live, revenue-generating client. Targeting AI Engineer, AI Security Engineer, DevSecOps, and Cloud/Security roles.",
+  "summary": "AI Security Engineer at SecGenie with a background in security operations, cloud infrastructure, and applied AI. Certified Ethical Hacker (CEH) with hands-on experience in SIEM monitoring, vulnerability assessment, and incident response. Founded CipherAI, a production AI SaaS platform integrating LLM APIs, authentication, and payments for a live, revenue-generating client. Targeting AI Engineer, AI Security Engineer, DevSecOps, and Cloud/Security roles.",
   "skills": [
    {
     "label": "Security Operations",
@@ -30,15 +30,21 @@
   ],
   "experience": [
    {
-    "role": "DevOps Engineer",
-    "org": "Stackly",
-    "from": "2026-03",
+    "role": "AI Security Engineer",
+    "org": "SecGenie",
+    "from": "2026-12",
     "to": null,
-    "whenRaw": "March 2026 – Present",
+    "whenRaw": "December 2026 – Present",
+    "bullets": []
+   },
+   {
+    "role": "Founder & Engineer",
+    "org": "CipherAI",
+    "from": "2025-01",
+    "to": "2026-11",
+    "whenRaw": "January 2025 – November 2026",
     "bullets": [
-     "Manage cloud infrastructure and CI/CD pipelines supporting scalable backend deployment.",
-     "Operate and maintain containerized applications with Docker to improve system reliability and deployment consistency.",
-     "Support DevOps best practices across build, release, and deployment workflows."
+     "Architected and built a multi-product AI SaaS platform (cipherai.in) spanning LLM chat, image/video generation, cybersecurity education, a job portal, hackathons, and certification systems."
     ]
    },
    {
@@ -69,7 +75,6 @@
     "name": "CipherAI — AI SaaS Platform (Founder)",
     "stack": "React, TypeScript, Firebase, Supabase, OpenRouter API, Clerk, Razorpay",
     "bullets": [
-     "Architected and built a multi-product AI SaaS platform (cipherai.in) spanning LLM chat, image/video generation, cybersecurity education, a job portal, hackathons, and certification systems.",
      "Integrated LLM APIs (OpenAI, OpenRouter) with Clerk authentication, Firebase Firestore, and Supabase storage to power 50+ AI tools and a credit-based usage system.",
      "Implemented Razorpay payment processing and an admin dashboard for user, job, and certificate management; delivered the platform to a real paying client, generating revenue from a live production SaaS product."
     ]
@@ -115,6 +120,6 @@
   "languages": "English, Telugu, Tamil, Hindi",
   "sourceFile": "JAISURYA_RESUME.docx",
   "sourcePath": "resume-source/en/JAISURYA_RESUME.docx",
-  "updated": "2026-12-02"
+  "updated": "2026-12-30"
  }
 }

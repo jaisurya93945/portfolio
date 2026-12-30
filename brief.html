@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Badathala Jaisurya | AI Security Engineer at SecGenie | Hiring brief</title>
+<meta name="description" content="Match a role to Badathala Jaisurya’s work in LLM security, agent provenance, DevSecOps, applied AI and security operations. Review source code and measured results.">
+<link rel="canonical" href="https://jaisurya93945.github.io/portfolio/brief.html">
+<link rel="alternate" type="text/plain" href="llms.txt" title="Plain-text profile">
+<meta property="og:title" content="Badathala Jaisurya · AI Security Engineer">
+<meta property="og:description" content="A short hiring brief with evidence from open-source code, evaluations and a production AI platform.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://jaisurya93945.github.io/portfolio/brief.html">
+<meta property="og:image" content="https://jaisurya93945.github.io/portfolio/assets/img/social.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Badathala Jaisurya, AI Security Engineer at SecGenie">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/img/favicon-32.png" type="image/png">
+<link rel="stylesheet" href="assets/css/fonts.css?v=23">
+<link rel="stylesheet" href="assets/css/style.css?v=25">
+<link rel="stylesheet" href="assets/css/brief.css?v=1">
+<script>
+try {
+  var theme = localStorage.getItem('theme');
+  if (theme) document.documentElement.dataset.theme = theme;
+} catch (e) {}
+</script>
+<script defer src="assets/js/brief.js?v=1"></script>
+</head>
+<body class="brief">
+<a href="#work" class="skip-link">Skip to selected work</a>
+<header class="brief-nav">
+  <a href="./" class="back">← Portfolio</a>
+  <nav aria-label="Candidate links">
+    <a href="https://github.com/jaisurya93945">GitHub</a>
+    <a href="https://www.linkedin.com/in/badathala-jaisurya/">LinkedIn</a>
+    <a class="btn" href="resume.html">Résumé</a>
+  </nav>
+</header>
+<main>
+  <section class="summary">
+    <div>
+      <p class="kicker">Hiring brief</p>
+      <h1>Badathala Jaisurya</h1>
+      <p class="role">AI Security Engineer at <strong>SecGenie</strong></p>
+      <p class="bio">I build controls for LLM applications and test how well they catch unsafe inputs and tool calls. I also founded CipherAI and shipped more than 50 AI tools to a paying client.</p>
+      <p class="location">Chennai, India · Open to remote work and relocation</p>
+      <a class="email" href="mailto:jaisurya524126@gmail.com">jaisurya524126@gmail.com ↗</a>
+    </div>
+    <div class="timeline-brief">
+      <h2>Experience</h2>
+      <ul>
+        <li><b>SecGenie</b><span>Dec 2026 – Present</span><p>AI Security Engineer</p></li>
+        <li><b>CipherAI</b><span>2025 – Nov 2026</span><p>Founder &amp; Engineer</p></li>
+        <li><b>TCS &amp; CFSS</b><span>2024</span><p>Cybersecurity internships</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="matcher" hidden aria-labelledby="match-title">
+    <h2 id="match-title"><label for="requirements">Find work that fits your role</label></h2>
+    <p class="hint" id="privacy">Paste a job description or pick a focus. Skill matching runs in this tab. Shared links contain only the selected projects.</p>
+    <div class="query">
+      <textarea id="requirements" aria-describedby="privacy" rows="2" maxlength="20000" autocomplete="off" spellcheck="false" placeholder="Try “Python, LLM guardrails, MCP and Docker”…"></textarea>
+      <button class="btn btn-primary" id="match" type="button">Find evidence ↓</button>
+    </div>
+    <div class="examples">
+      <button type="button" data-sample="AI security, prompt injection, agent security, LLMs, MCP">AI security</button>
+      <button type="button" data-sample="DevSecOps, CI/CD, dependency scanning, Docker, application security">DevSecOps</button>
+      <button type="button" data-sample="Machine learning research, PyTorch, evaluation, reproducibility, neuro-symbolic AI">ML research</button>
+      <button type="button" data-sample="TypeScript, SaaS, React, Firebase, API integration, payments">Product engineering</button>
+      <button type="button" id="reset">Show all</button>
+    </div>
+  </section>
+
+  <section id="work" aria-labelledby="work-title">
+    <header class="results-head">
+      <h2 id="work-title" tabindex="-1">Selected work</h2>
+      <button id="share" class="btn" type="button" hidden>Copy shortlist link</button>
+    </header>
+    <p id="summary" role="status"></p>
+    <p id="copied" role="status"></p>
+    <input hidden readonly id="manual" aria-label="Shortlist link">
+    <div id="results">
+      <article id="sentinelcore" data-topics="ai-security,llm,prompt,mcp,guardrails,python,fastapi,evaluation,rag">
+        <h3>SentinelCore</h3>
+        <div>
+          <p>I built a gateway that inspects prompts, retrieved documents and tool calls. On 744 labelled inputs, v0.3 reached <b>96.8% precision and 17.7% recall</b>. It missed most attacks, so I use replay tests to measure each change.</p>
+          <a href="https://github.com/jaisurya93945/sentinelcore/tree/main/docs/research">Evaluation report ↗</a>
+          <a href="./#lab">Try the browser demo →</a>
+        </div>
+      </article>
+      <article id="idensec" data-topics="ai-security,agents,provenance,python,evaluation,guardrails">
+        <h3>IdenSec</h3>
+        <div>
+          <p>I track where an agent’s tool arguments come from. A web page can supply facts without choosing who receives an email. One AgentDojo configuration reached <b>96.7% security at 43.3% utility</b>, showing the cost of stricter controls.</p>
+          <a href="https://github.com/jaisurya93945/idensec">AgentDojo results ↗</a>
+        </div>
+      </article>
+      <article id="cipherai" data-topics="saas,typescript,react,firebase,supabase,auth,payments,api,llm,appsec">
+        <h3>CipherAI</h3>
+        <div>
+          <p>I built a paid AI platform with <b>50+ tools</b>, Clerk authentication, credit tracking and Razorpay payments. The case study documents the access decisions I made and the checks I would strengthen.</p>
+          <a href="https://github.com/jaisurya93945/cipherai-security-case-study">Security case study ↗</a>
+          <a href="https://cipherai.in">Product ↗</a>
+        </div>
+      </article>
+      <article id="neurogenesis" data-topics="research,ml,pytorch,python,reproducibility,evaluation,symbolic">
+        <h3>NeuroGenesis</h3>
+        <div>
+          <p>I studied whether a model learns the right concepts when it gets the answer right. Across <b>152 tasks</b>, shortcut counts predicted concept grounding. Direct concept supervision still cost less than the rule selection method I tested.</p>
+          <a href="https://github.com/jaisurya93945/NeuroGenesis/blob/main/RESULTS.md">Research results ↗</a>
+        </div>
+      </article>
+      <article id="delivery" data-topics="devsecops,ci,docker,dependencies,python,appsec">
+        <h3>Secure delivery</h3>
+        <div>
+          <p>In SentinelCore, I added a blocking <b>pip-audit</b> check to CI and a multi-stage Dockerfile that runs the service as a non-root user.</p>
+          <a href="https://github.com/jaisurya93945/sentinelcore/blob/main/.github/workflows/ci.yml">CI workflow ↗</a>
+          <a href="https://github.com/jaisurya93945/sentinelcore/blob/main/Dockerfile">Dockerfile ↗</a>
+        </div>
+      </article>
+      <article id="operations" data-topics="soc,siem,splunk,elk,incident,linux,assessment">
+        <h3>Security operations</h3>
+        <div>
+          <p>At Tata Consultancy Services, I monitored SIEM alerts, helped triage incidents and documented remediation steps. At CFSS, I reviewed Linux configurations and assisted with security testing.</p>
+          <a href="resume.html">Experience and lab work →</a>
+        </div>
+      </article>
+    </div>
+  </section>
+</main>
+<footer>
+  <a href="./#contact">Contact Jaisurya →</a>
+  <a href="llms.txt">Plain-text profile</a>
+</footer>
+</body>
+</html>

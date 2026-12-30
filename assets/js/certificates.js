@@ -420,8 +420,6 @@
         card.href = c.profileUrl;
         card.target = '_blank';
         card.rel = 'noopener noreferrer me';
-        card.setAttribute('aria-label', (c.platform || '') + ' \u2014 ' +
-          t('ctf.profile', 'view profile'));
       }
       card.style.setProperty('--stagger', i * 60 + 'ms');
       card.classList.add('cert-enter');

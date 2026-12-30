@@ -77,7 +77,7 @@
   function load(code) {
     if (code === 'en') return Promise.resolve({});
     if (cache[code]) return Promise.resolve(cache[code]);
-    return fetch('assets/i18n/' + code + '.json', { cache: 'force-cache' })
+    return fetch('assets/i18n/' + code + '.json', { cache: 'no-cache' })
       .then(function (r) { if (!r.ok) throw new Error('http ' + r.status); return r.json(); })
       .then(function (d) { cache[code] = d; return d; })
       .catch(function () { return {}; }); // fall back to English, never break the page

@@ -5,6 +5,8 @@
 > Certified Ethical Hacker, SOC-trained, founder of a revenue-generating AI SaaS,
 > and author of open-source AI threat-detection tooling.
 
+**Current role:** AI Security Engineer at SecGenie since December 2026
+**Hiring brief:** https://jaisurya93945.github.io/portfolio/brief.html
 **Site:** https://jaisurya93945.github.io/portfolio/
 **Contact:** jaisurya524126@gmail.com · +91 81435 16981
 **Profiles:** https://github.com/jaisurya93945 · https://www.linkedin.com/in/badathala-jaisurya/ · https://cipherai.in
@@ -20,8 +22,7 @@ neuro-symbolic research, and a production multi-tenant AI platform with a
 paying customer. The through-line is verifiable engineering: the detection
 engine ships with a deterministic rule set and a test suite, the research
 preregisters its hypotheses and publishes the ones that failed, and the
-portfolio itself runs the detection engine client-side so a reader can test
-the claims directly in the browser.
+portfolio includes a separate 17-rule browser demo.
 
 ## Evidence
 
@@ -30,7 +31,7 @@ the claims directly in the browser.
 | Detector precision | 96.8% | SentinelCore `docs/research/` |
 | Detector recall | 17.7% | SentinelCore `docs/research/` — published, not omitted |
 | False-positive rate | 0.5% | SentinelCore `docs/research/` |
-| Labelled attacks replayed | 744 | SentinelCore evaluation set |
+| Labelled examples (345 malicious, 399 benign) | 744 | SentinelCore evaluation set |
 | Deterministic detection rules | 17 | Runnable live on the site's "Live lab" |
 | IdenSec security ceiling | 96.7% | IdenSec, measured against AgentDojo |
 | Models in IdenSec's decision path | 0 | IdenSec source — the check is deterministic |
@@ -92,11 +93,9 @@ the claims directly in the browser.
 
 ## Experience
 
-- **DevOps Engineer — Stackly** (March 2026 – present)
-  Cloud infrastructure and CI/CD pipelines for scalable backend deployment;
-  containerised workloads on Docker; security gates in the release pipeline.
+- **AI Security Engineer — SecGenie** (December 2026 – present)
 
-- **Founder & Engineer — CipherAI** (2025 – present)
+- **Founder & Engineer — CipherAI** (2025 – November 2026)
   Architected and shipped the multi-product AI SaaS platform above, including
   payments, auth and an admin console, to a real paying client.
 
@@ -150,10 +149,11 @@ Supabase, LLM API integration.
 English (fluent), Telugu, Tamil, Hindi. The portfolio itself is published in
 11 languages (en, de, fr, nl, es, it, pt, pl, hi, ta, te).
 
-## Notes for automated readers
+## Evaluation sources
 
-Every number above is reproducible from the linked repositories or directly
-on the site. The detection engine that produces the precision/recall figures runs
-client-side in the "Live lab" section, so its verdicts can be checked against
-arbitrary input without contacting a server. No claim here is unsupported by
-the artefacts it points to.
+The portfolio lab demonstrates 17 rules in the browser. The precision and
+recall figures come from the SentinelCore v0.3 evaluation.
+https://github.com/jaisurya93945/sentinelcore/tree/main/docs/research
+
+IdenSec’s 96.7% security result came at 43.3% utility.
+https://github.com/jaisurya93945/idensec

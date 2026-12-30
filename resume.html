@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Résumé — Badathala Jaisurya</title>
 <meta name="description" content="Résumé of Badathala Jaisurya — AI Security, DevSecOps, MLOps and Cloud Security engineer. Adapts to German, UK/Irish, US, Indian and international CV conventions.">
+<link rel="canonical" href="https://jaisurya93945.github.io/portfolio/resume.html">
 <meta name="robots" content="index, follow">
 <link rel="icon" href="assets/img/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="icon" href="assets/img/favicon-16.png" sizes="16x16" type="image/png">
@@ -14,7 +15,7 @@
 <link rel="stylesheet" href="assets/css/fonts.css?v=7">
 <style>
 :root{
-  --ink:#14151a; --ink-2:#4a4f5a; --ink-3:#858b98;
+  --ink:#14151a; --ink-2:#4a4f5a; --ink-3:#626979;
   --line:#e3e6ec; --acc:#0d7d72; --paper:#fff; --shell:#eceae5;
   --sans:"Inter",ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
   --display:"Inter",var(--sans);
@@ -47,7 +48,7 @@ html:not([data-region="orig"]) #origWrap{display:none}
 .cert-shots a:hover{border-color:var(--acc)}
 .cert-shots img{display:block;width:100%;height:132px;object-fit:cover;background:var(--shell)}
 .cert-shots figcaption{padding:8px 10px;font-size:.76rem;color:var(--ink-2);line-height:1.35}
-@media print{.cert-shots img{height:auto}}
+@media print{.cert-shots{display:none}}
 
 /* ---------- toolbar ---------- */
 .bar{
@@ -90,6 +91,7 @@ html:not([data-region="orig"]) #origWrap{display:none}
 .name{font-size:27pt;font-weight:700;margin-top:5px}
 .tagline{color:var(--acc);font-weight:600;font-size:11pt;margin-top:4px}
 .contact{margin-top:10px;color:var(--ink-2);font-size:9.1pt;line-height:1.75}
+.contact a{color:inherit;text-underline-offset:2px;overflow-wrap:anywhere}
 .contact span::after{content:"  ·  ";color:var(--ink-3)}
 .contact span:last-child::after{content:""}
 .photo{width:104px;height:132px;object-fit:cover;border:1px solid var(--line);border-radius:3px;flex:0 0 auto}
@@ -143,11 +145,16 @@ html[data-region="us"] h2.sec{margin:15px 0 6px}
   html[data-region="uk"] h2.sec{margin:12px 0 5px}
   .bar,.hint,.noprint{display:none!important}
   .sheet{margin:0;max-width:none;padding:0;box-shadow:none}
-  h2.sec{margin-top:13px}
+  h2.sec{margin-top:13px;break-after:avoid}
+  .sheet{line-height:1.42}
+  .item{margin-top:9px}
+  .item li{font-size:9.4pt}
+  .item ul{gap:2px}
+  .kv{row-gap:4px}
   .item,.item-head{break-inside:avoid;page-break-inside:avoid}
   @page{size:A4;margin:13mm 14mm}
 }
-@media (max-width:720px){
+@media screen and (max-width:720px){
   .sheet{padding:26px 22px 34px;margin:14px 10px 40px}
   .kv{grid-template-columns:1fr}
   .cols{columns:1}
@@ -196,14 +203,21 @@ html[data-region="us"] h2.sec{margin:15px 0 6px}
   <p class="hint"><b id="hintLabel">Format</b> <span id="regionNote"></span></p>
 </nav>
 
-<main class="sheet" id="sheet" aria-live="polite"></main>
+<main class="sheet" id="sheet" aria-live="polite">
+  <noscript>
+    <h1>Badathala Jaisurya</h1>
+    <p>AI Security Engineer at SecGenie · December 2026 – Present</p>
+    <p>Founder &amp; Engineer at CipherAI · 2025 – November 2026</p>
+    <p><a href="assets/Badathala-Jaisurya-Resume.pdf">Download résumé (PDF)</a> · <a href="brief.html">Hiring brief</a> · <a href="https://www.linkedin.com/in/badathala-jaisurya/">LinkedIn</a></p>
+  </noscript>
+</main>
 
 <section id="origWrap" hidden aria-label="Résumé as uploaded">
   <iframe id="origFrame" title="Résumé as uploaded" loading="lazy"></iframe>
   <p id="origFallback" class="orig-fallback" hidden></p>
 </section>
 
-<script src="assets/js/resume.js" defer></script>
+<script src="assets/js/resume.js?v=25" defer></script>
 <script defer>
 document.addEventListener('DOMContentLoaded', function () {
   var R = window.RESUME;
@@ -250,6 +264,11 @@ document.addEventListener('DOMContentLoaded', function () {
     if (cls) n.className = cls;
     if (text !== undefined) n.textContent = text;
     return n;
+  }
+
+  function dateRange(item, lang) {
+    if (/^\d{4}$/.test(item.whenRaw)) return item.whenRaw;
+    return fmtDate(item.from, region, lang) + ' – ' + fmtDate(item.to, region, lang);
   }
 
   function bulletList(arr, cls) {
@@ -301,7 +320,7 @@ document.addEventListener('DOMContentLoaded', function () {
         a.appendChild(box);
       } else {
         var img = document.createElement('img');
-        img.src = src; img.alt = c.caption; img.loading = 'lazy'; img.decoding = 'async';
+        img.src = src; img.alt = c.caption || "View certificate"; img.loading = 'lazy'; img.decoding = 'async';
         a.appendChild(img);
       }
       var cap = document.createElement('figcaption');
@@ -342,7 +361,18 @@ document.addEventListener('DOMContentLoaded', function () {
     var c = el('p', 'contact');
     [pick(CV.contact.location, lang), CV.contact.phone, CV.contact.email,
      CV.contact.linkedin, CV.contact.github, CV.contact.site]
-      .forEach(function (v) { c.appendChild(el('span', '', v)); });
+      .forEach(function (v, i) {
+        if (!v) return;
+        var field = el('span', '', '');
+        var href = ['', 'tel:' + CV.contact.phone.replace(/[^+0-9]/g, ''), 'mailto:' + CV.contact.email,
+                    CV.contact.linkedin, 'https://' + CV.contact.github, 'https://' + CV.contact.site][i];
+        if (href && /^(https:\/\/|tel:|mailto:)/i.test(href)) {
+          var link = el('a', '', v);
+          link.href = href;
+          field.appendChild(link);
+        } else field.textContent = v;
+        c.appendChild(field);
+      });
     main.appendChild(c);
     head.appendChild(main);
 
@@ -396,10 +426,11 @@ document.addEventListener('DOMContentLoaded', function () {
           var h = el('div', 'item-head');
           h.appendChild(el('h3', 'item-role', pick(job.role, lang)));
           h.appendChild(el('span', 'item-when',
-            fmtDate(job.from, region, lang) + ' – ' + fmtDate(job.to, region, lang)));
+            dateRange(job, lang)));
           it.appendChild(h);
           it.appendChild(el('p', 'item-org', job.org));
-          it.appendChild(bulletList(pick(job.bullets, lang)));
+          var bullets = pick(job.bullets, lang);
+          if (bullets.length) it.appendChild(bulletList(bullets));
           sheet.appendChild(it);
         });
 
@@ -433,7 +464,7 @@ document.addEventListener('DOMContentLoaded', function () {
           var h = el('div', 'item-head');
           h.appendChild(el('h3', 'item-role', pick(ed.degree, lang)));
           h.appendChild(el('span', 'item-when',
-            fmtDate(ed.from, region, lang) + ' – ' + fmtDate(ed.to, region, lang)));
+            dateRange(ed, lang)));
           it.appendChild(h);
           it.appendChild(el('p', 'item-org', pick(ed.org, lang)));
           sheet.appendChild(it);
